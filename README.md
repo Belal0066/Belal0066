@@ -21,10 +21,11 @@
 <h2 align="center"><img src="assets/sections/about.svg" alt="About" height="46" /></h2>
 
 <p align="center">
-  Computer Engineering graduate, Ain Shams University × University of East London, 2026.<br />
-  I build systems where LLMs are scoped to the genuinely ambiguous work and everything else
-  compiles down to deterministic code. I like the place where models meet machines:
-  serving them, measuring them honestly, and the Linux underneath it all.
+  Computer engineer interested in building systems that make machines do interesting things.
+</p>
+
+<p align="center">
+  Currently exploring AI systems, inference, and the engineering underneath intelligent software.
 </p>
 
 <br />
